@@ -1,5 +1,5 @@
 
-const API_URL = "https://med-track-backend.vercel.app/";
+const API_URL = "https://med-track-backend.vercel.app";
 
 const $ = (id) => document.getElementById(id);
 
